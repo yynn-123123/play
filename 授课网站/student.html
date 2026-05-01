@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>成为学生 - 曜维精英教育工作室</title>
+    <link rel="stylesheet" href="css/Untitled-1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .subject-header {
+            background: url('images/网页背景图.png');
+            background-size: cover;
+            background-position: center;
+            padding: 150px 0 100px;
+            text-align: center;
+            color: #fff;
+            margin-top: 70px;
+        }
+        
+        .subject-header h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .subject-header p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .student-section {
+            padding: 100px 0;
+            background-color: #fff;
+        }
+        
+        .student-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .student-content h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: #333;
+            text-align: center;
+        }
+        
+        .student-content p {
+            margin-bottom: 20px;
+            line-height: 1.8;
+            color: #666;
+        }
+        
+        .student-benefits {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .benefit-item {
+            background-color: #f9f9f9;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .benefit-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .benefit-item i {
+            font-size: 48px;
+            color: #3498db;
+            margin-bottom: 20px;
+        }
+        
+        .benefit-item h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .apply-process {
+            margin-top: 50px;
+        }
+        
+        .process-step {
+            display: flex;
+            margin-bottom: 30px;
+            align-items: flex-start;
+        }
+        
+        .step-number {
+            width: 40px;
+            height: 40px;
+            background-color: #3498db;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+        
+        .step-content {
+            flex: 1;
+        }
+        
+        .step-content h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .step-content p {
+            color: #666;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            color: #3498db;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .back-link:hover {
+            color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>曜维精英教育工作室</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">首页</a></li>
+                <li><a href="index.html#about">工作室介绍</a></li>
+                <li><a href="index.html#services">家教服务</a></li>
+                <li><a href="index.html#news">家教资讯</a></li>
+                <li><a href="index.html#contact">联系我们</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 页面头部 -->
+    <section class="subject-header">
+        <div class="container">
+            <h1>成为学生</h1>
+            <p>加入曜维精英教育工作室，享受专业的一对一辅导服务</p>
+        </div>
+    </section>
+
+    <!-- 成为学生部分 -->
+    <section class="student-section">
+        <div class="container">
+            <div class="student-content">
+                <h2>为什么选择曜维精英教育工作室？</h2>
+                <p>我们致力于为学生提供高质量的一对一辅导服务，帮助学生提高学习成绩，培养学习兴趣，掌握学习方法。无论您是需要针对特定学科的辅导，还是希望全面提升学习能力，我们都能为您提供专业的解决方案。</p>
+                
+                <div class="student-benefits">
+                    <div class="benefit-item">
+                        <i class="fas fa-user-tie"></i>
+                        <h3>专业教师团队</h3>
+                        <p>我们的教师团队由来自知名高校的专业教师组成，具有丰富的教学经验和专业知识</p>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-laptop"></i>
+                        <h3>线上教学平台</h3>
+                        <p>使用先进的在线教学工具，确保教学质量和学习效果</p>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-book"></i>
+                        <h3>个性化教学</h3>
+                        <p>根据学生的学习特点和需求，量身定制教学计划，提高学习效率</p>
+                    </div>
+                    <div class="benefit-item">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>学习效果跟踪</h3>
+                        <p>定期评估学习效果，及时调整教学策略，确保学生取得进步</p>
+                    </div>
+                </div>
+                
+                <div class="apply-process">
+                    <h2>申请流程</h2>
+                    <div class="process-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>联系我们</h3>
+                            <p>通过电话、邮箱或小红书联系我们，说明您的学习需求和目标</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>学习评估</h3>
+                            <p>我们会对学生的学习情况进行评估，了解学生的学习水平和需求</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>制定计划</h3>
+                            <p>根据评估结果，为学生制定个性化的学习计划和辅导方案</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>开始学习</h3>
+                            <p>安排合适的教师进行一对一辅导，定期跟踪学习效果</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="index.html#contact" class="back-link"><i class="fas fa-arrow-left"></i> 返回联系我们</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>曜维精英教育工作室</h2>
+                    <p>专业线上一对一家教服务</p>
+                </div>
+                <div class="footer-links">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="index.html#home">首页</a></li>
+                        <li><a href="index.html#about">工作室介绍</a></li>
+                        <li><a href="index.html#services">家教服务</a></li>
+                        <li><a href="index.html#news">家教资讯</a></li>
+                        <li><a href="index.html#contact">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>关注我们</h3>
+                    <ul>
+                        <li><a href="#"><i class="fab fa-weixin"></i></a></li>
+                        <li><a href="#"><i class="fab fa-weibo"></i></a></li>
+                        <li><a href="#"><i class="fab fa-qq"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 曜维精英教育工作室. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/Untitled-3.js"></script>
+</body>
+</html>

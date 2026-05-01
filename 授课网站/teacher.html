@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>成为老师 - 曜维精英教育工作室</title>
+    <link rel="stylesheet" href="css/Untitled-1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .subject-header {
+            background: url('images/网页背景图.png');
+            background-size: cover;
+            background-position: center;
+            padding: 150px 0 100px;
+            text-align: center;
+            color: #fff;
+            margin-top: 70px;
+        }
+        
+        .subject-header h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .subject-header p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .teacher-section {
+            padding: 100px 0;
+            background-color: #fff;
+        }
+        
+        .teacher-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .teacher-content h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: #333;
+            text-align: center;
+        }
+        
+        .teacher-content p {
+            margin-bottom: 20px;
+            line-height: 1.8;
+            color: #666;
+        }
+        
+        .teacher-requirements {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 50px 0;
+        }
+        
+        .requirement-item {
+            background-color: #f9f9f9;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .requirement-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        
+        .requirement-item i {
+            font-size: 48px;
+            color: #3498db;
+            margin-bottom: 20px;
+        }
+        
+        .requirement-item h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        
+        .apply-process {
+            margin-top: 50px;
+        }
+        
+        .process-step {
+            display: flex;
+            margin-bottom: 30px;
+            align-items: flex-start;
+        }
+        
+        .step-number {
+            width: 40px;
+            height: 40px;
+            background-color: #3498db;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+        
+        .step-content {
+            flex: 1;
+        }
+        
+        .step-content h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .step-content p {
+            color: #666;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            color: #3498db;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .back-link:hover {
+            color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>曜维精英教育工作室</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html#home">首页</a></li>
+                <li><a href="index.html#about">工作室介绍</a></li>
+                <li><a href="index.html#services">家教服务</a></li>
+                <li><a href="index.html#news">家教资讯</a></li>
+                <li><a href="index.html#contact">联系我们</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 页面头部 -->
+    <section class="subject-header">
+        <div class="container">
+            <h1>成为老师</h1>
+            <p>加入曜维精英教育工作室，成为我们专业教师团队的一员</p>
+        </div>
+    </section>
+
+    <!-- 成为老师部分 -->
+    <section class="teacher-section">
+        <div class="container">
+            <div class="teacher-content">
+                <h2>为什么加入曜维精英教育工作室？</h2>
+                <p>我们欢迎有教学经验和专业知识的教师加入我们的团队。在这里，您将有机会展示您的教学才能，帮助学生实现学习目标，同时获得有竞争力的薪酬和职业发展机会。</p>
+                
+                <div class="teacher-requirements">
+                    <div class="requirement-item">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h3>教育背景</h3>
+                        <p>具有相关学科的本科及以上学历，有教学经验者优先</p>
+                    </div>
+                    <div class="requirement-item">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                        <h3>教学能力</h3>
+                        <p>具备扎实的学科知识，良好的沟通能力和教学方法</p>
+                    </div>
+                    <div class="requirement-item">
+                        <i class="fas fa-clock"></i>
+                        <h3>工作时间</h3>
+                        <p>灵活的工作时间，可根据个人情况安排教学任务</p>
+                    </div>
+                    <div class="requirement-item">
+                        <i class="fas fa-hand-holding-usd"></i>
+                        <h3>薪酬待遇</h3>
+                        <p>有竞争力的薪酬体系，根据教学经验和效果进行评估</p>
+                    </div>
+                </div>
+                
+                <div class="apply-process">
+                    <h2>申请流程</h2>
+                    <div class="process-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>提交申请</h3>
+                            <p>通过电话、邮箱联系我们，提交您的简历和相关证明材料</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>面试评估</h3>
+                            <p>我们会对您的教学能力和专业知识进行评估</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>培训考核</h3>
+                            <p>参加我们的教师培训，通过考核后正式加入团队</p>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>开始教学</h3>
+                            <p>根据您的专业和经验，安排适合的教学任务</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <a href="index.html#contact" class="back-link"><i class="fas fa-arrow-left"></i> 返回联系我们</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>曜维精英教育工作室</h2>
+                    <p>专业线上一对一家教服务</p>
+                </div>
+                <div class="footer-links">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="index.html#home">首页</a></li>
+                        <li><a href="index.html#about">工作室介绍</a></li>
+                        <li><a href="index.html#services">家教服务</a></li>
+                        <li><a href="index.html#news">家教资讯</a></li>
+                        <li><a href="index.html#contact">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>关注我们</h3>
+                    <ul>
+                        <li><a href="#"><i class="fab fa-weixin"></i></a></li>
+                        <li><a href="#"><i class="fab fa-weibo"></i></a></li>
+                        <li><a href="#"><i class="fab fa-qq"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 曜维精英教育工作室. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/Untitled-3.js"></script>
+</body>
+</html>
